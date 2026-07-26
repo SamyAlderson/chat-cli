@@ -1,19 +1,28 @@
-# Ignore node_modules and yarn.lock
+# .gitignore
+# ignore node_modules and vendor directories
 node_modules/
-yarn.lock
+vendor/
 
-# Ignore IDE temp files
+# ignore go build artifacts
+*.log
+*.tmp
+*.exe
+
+# ignore IDE files
 .idea/
 .vscode/
 
-# Ignore Docker build files
-docker-compose.yml
-docker-compose.override.yml
-docker-compose.dev.yml
+# ignore git submodules
+.gitmodules
+.gitignore
 
-# Ignore other stuff
-.env
-coverage/
-__pycache__/
-*.pyc
-*.log
+# ignore docker build artifacts
+docker/
+
+# ignore macOS specific files
+.DS_Store
+
+# ignore Windows specific files
+Thumbs.db
+ehthumbs.db
+```
